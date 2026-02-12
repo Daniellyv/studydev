@@ -1,71 +1,103 @@
 import Image from "next/image"
 
 export default function Home() {
-
-  <Home.png
-  src="/studydev-hero.png"
-  alt="Plataforma StudyDev"
-  width={700}
-  height={500}
-  className="mx-auto rounded-2xl shadow-xl mt-8"
-/>
-
   return (
-    <main className="min-h-screen bg-gradient-to-r from-purple-700 to-blue-600 text-white">
-      
-      {/* NAVBAR */}
-      <nav className="flex justify-between items-center p-6 max-w-6xl mx-auto">
-        <h1 className="text-2xl font-bold">StudyDev 🚀</h1>
+    <main className="min-h-screen bg-gradient-to-br from-purple-900 via-indigo-900 to-blue-900 text-white">
 
-        <div className="space-x-6 hidden md:flex">
-          <a href="#home" className="hover:text-gray-200">Home</a>
-          <a href="#sobre" className="hover:text-gray-200">Sobre</a>
-          <a href="#recursos" className="hover:text-gray-200">Recursos</a>
-          <a href="#contato" className="hover:text-gray-200">Contato</a>
-          <a href="/login" className="bg-white text-purple-700 px-4 py-2 rounded-lg font-semibold hover:bg-gray-200">
+      {/* NAVBAR */}
+      <header className="flex justify-between items-center px-8 py-6">
+        <h1 className="text-2xl font-bold">
+          <span className="text-white">Study</span>
+          <span className="text-purple-400">Dev</span>
+        </h1>
+
+        <nav className="space-x-6 hidden md:flex">
+          <a href="#recursos" className="hover:text-purple-300">Recursos</a>
+          <a href="#contato" className="hover:text-purple-300">Contato</a>
+          <button className="bg-purple-600 px-4 py-2 rounded-xl hover:bg-purple-500 transition">
             Login
-          </a>
-        </div>
-      </nav>
+          </button>
+        </nav>
+      </header>
 
       {/* HERO */}
-      <section id="home" className="text-center mt-20 px-6">
-        <h2 className="text-4xl font-bold mb-6">
-          Organize seus estudos de programação em um só lugar
-        </h2>
+      <section className="flex flex-col md:flex-row items-center justify-between px-8 md:px-20 mt-20">
 
-        <p className="mb-8 text-lg">
-          Crie seu roadmap personalizado com links do YouTube e domine sua stack.
-        </p>
+        {/* TEXTO */}
+        <div className="max-w-xl">
+          <h2 className="text-5xl font-extrabold leading-tight">
+            Organize seus estudos
+            <span className="block text-purple-400">
+              como uma dev de alto nível 🚀
+            </span>
+          </h2>
 
-        <button className="bg-white text-purple-700 px-6 py-3 rounded-xl font-bold hover:bg-gray-200">
-          Cadastrar Email
-        </button>
-      </section>
+          <p className="mt-6 text-lg text-gray-300">
+            Crie roadmaps personalizados com links do YouTube,
+            organize sua stack e acompanhe sua evolução
+            em um só lugar.
+          </p>
 
-      {/* SOBRE */}
-      <section id="sobre" className="mt-32 text-center px-6">
-        <h3 className="text-3xl font-bold mb-6">Sobre</h3>
-        <p>
-          O StudyDev ajuda desenvolvedores a criarem um plano de estudos estratégico,
-          organizado e focado em resultados reais.
-        </p>
+          <div className="mt-8 flex gap-4">
+            <button className="bg-purple-600 px-6 py-3 rounded-2xl font-semibold hover:bg-purple-500 transition shadow-lg">
+              Começar Agora
+            </button>
+
+            <button className="border border-purple-400 px-6 py-3 rounded-2xl font-semibold hover:bg-purple-800 transition">
+              Ver Recursos
+            </button>
+          </div>
+        </div>
+
+        {/* IMAGEM */}
+        <div className="mt-12 md:mt-0">
+          <Image
+            src="/studydev-hero.png"
+            alt="Plataforma StudyDev"
+            width={600}
+            height={500}
+            className="rounded-3xl shadow-2xl"
+          />
+        </div>
+
       </section>
 
       {/* RECURSOS */}
-      <section id="recursos" className="mt-32 text-center px-6">
-        <h3 className="text-3xl font-bold mb-6">Recursos</h3>
-        <p>✔️ Roadmap personalizado</p>
-        <p>✔️ Links organizados do YouTube</p>
-        <p>✔️ Controle de progresso</p>
+      <section id="recursos" className="mt-32 px-8 md:px-20 text-center">
+        <h3 className="text-3xl font-bold mb-10">Recursos</h3>
+
+        <div className="grid md:grid-cols-3 gap-8">
+
+          <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-lg">
+            <h4 className="text-xl font-semibold mb-4">Roadmap Inteligente</h4>
+            <p className="text-gray-300">
+              Monte seu plano de estudos por tecnologia e nível.
+            </p>
+          </div>
+
+          <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-lg">
+            <h4 className="text-xl font-semibold mb-4">Links Organizados</h4>
+            <p className="text-gray-300">
+              Adicione vídeos do YouTube organizados por assunto.
+            </p>
+          </div>
+
+          <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-lg">
+            <h4 className="text-xl font-semibold mb-4">Controle de Progresso</h4>
+            <p className="text-gray-300">
+              Acompanhe sua evolução e domine sua stack.
+            </p>
+          </div>
+
+        </div>
       </section>
 
       {/* CONTATO */}
-      <section id="contato" className="mt-32 text-center px-6 pb-20">
+      <section id="contato" className="mt-32 pb-20 text-center">
         <h3 className="text-3xl font-bold mb-6">Contato</h3>
-        <p>contato@studydev.com</p>
+        <p className="text-gray-400">contato@studydev.com</p>
       </section>
 
     </main>
-  );
+  )
 }
