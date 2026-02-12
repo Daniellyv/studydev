@@ -1,15 +1,60 @@
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gray-100">
-      <div className="bg-white p-10 rounded-2xl shadow-md text-center">
-        <h1 className="text-3xl font-bold mb-4">Studydev 🚀</h1>
-        <p className="text-gray-600">
-          Organize seus estudos de programação em um só lugar.
+    <main className="min-h-screen bg-gradient-to-r from-purple-700 to-blue-600 text-white">
+      
+      {/* NAVBAR */}
+      <nav className="flex justify-between items-center p-6 max-w-6xl mx-auto">
+        <h1 className="text-2xl font-bold">StudyDev 🚀</h1>
+
+        <div className="space-x-6 hidden md:flex">
+          <a href="#home" className="hover:text-gray-200">Home</a>
+          <a href="#sobre" className="hover:text-gray-200">Sobre</a>
+          <a href="#recursos" className="hover:text-gray-200">Recursos</a>
+          <a href="#contato" className="hover:text-gray-200">Contato</a>
+          <a href="/login" className="bg-white text-purple-700 px-4 py-2 rounded-lg font-semibold hover:bg-gray-200">
+            Login
+          </a>
+        </div>
+      </nav>
+
+      {/* HERO */}
+      <section id="home" className="text-center mt-20 px-6">
+        <h2 className="text-4xl font-bold mb-6">
+          Organize seus estudos de programação em um só lugar
+        </h2>
+
+        <p className="mb-8 text-lg">
+          Crie seu roadmap personalizado com links do YouTube e domine sua stack.
         </p>
-        <button className="mt-6 bg-black text-white px-6 py-2 rounded-xl">
-          Começar
+
+        <button className="bg-white text-purple-700 px-6 py-3 rounded-xl font-bold hover:bg-gray-200">
+          Cadastrar Email
         </button>
-      </div>
+      </section>
+
+      {/* SOBRE */}
+      <section id="sobre" className="mt-32 text-center px-6">
+        <h3 className="text-3xl font-bold mb-6">Sobre</h3>
+        <p>
+          O StudyDev ajuda desenvolvedores a criarem um plano de estudos estratégico,
+          organizado e focado em resultados reais.
+        </p>
+      </section>
+
+      {/* RECURSOS */}
+      <section id="recursos" className="mt-32 text-center px-6">
+        <h3 className="text-3xl font-bold mb-6">Recursos</h3>
+        <p>✔️ Roadmap personalizado</p>
+        <p>✔️ Links organizados do YouTube</p>
+        <p>✔️ Controle de progresso</p>
+      </section>
+
+      {/* CONTATO */}
+      <section id="contato" className="mt-32 text-center px-6 pb-20">
+        <h3 className="text-3xl font-bold mb-6">Contato</h3>
+        <p>contato@studydev.com</p>
+      </section>
+
     </main>
-  )
+  );
 }
