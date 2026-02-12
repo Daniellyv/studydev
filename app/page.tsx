@@ -20,9 +20,9 @@ export default function Home() {
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
 
         <h1 className="text-5xl md:text-6xl font-bold mb-6">
-          Organize seus estudos
+          Plataforma que vai mudar o seu jeito de estudar
           <br />
-          <span className="text-purple-400">como uma desenvolvedora profissional</span>
+          <span className="text-purple-400">Desenvolvido pela TDC</span>
         </h1>
 
         <p className="max-w-2xl text-lg mb-8 text-gray-200">
