@@ -1,4 +1,15 @@
+import Image from "next/image"
+
 export default function Home() {
+
+  <Home.png
+  src="/studydev-hero.png"
+  alt="Plataforma StudyDev"
+  width={700}
+  height={500}
+  className="mx-auto rounded-2xl shadow-xl mt-8"
+/>
+
   return (
     <main className="min-h-screen bg-gradient-to-r from-purple-700 to-blue-600 text-white">
       
