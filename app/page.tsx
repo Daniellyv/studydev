@@ -25,22 +25,46 @@ export default function Home() {
         </div>
       </header>
 
-
       {/* HERO */}
       <section
         id="home"
         className="relative h-screen flex items-center justify-center text-center"
       >
+        {/* Imagem */}
         <img
-          src="/Home.png"
+          src="/hero.png"
+          alt="Imagem principal StudyDev"
           className="absolute inset-0 w-full h-full object-cover"
         />
+
+        {/* Overlay */}
         <div className="absolute inset-0 bg-black/70"></div>
 
-        <div className="relative z-10 px-6 max-w-3xl">
-          <h2 className="text-5xl font-bold mb-6">
+        {/* Conteúdo */}
+        <div className="relative z-10 px-6 max-w-4xl">
+
+          {/* ✅ QUALIDADES */}
+          <div className="flex justify-center gap-6 mb-6 text-sm md:text-base text-gray-200 flex-wrap">
+            <span className="flex items-center gap-2">
+              <span className="text-green-400 text-xl">✓</span>
+              Conteúdo filtrado
+            </span>
+
+            <span className="flex items-center gap-2">
+              <span className="text-green-400 text-xl">✓</span>
+              Evolução guiada
+            </span>
+
+            <span className="flex items-center gap-2">
+              <span className="text-green-400 text-xl">✓</span>
+              Clareza diária do próximo passo
+            </span>
+          </div>
+
+          <h2 className="text-5xl md:text-6xl font-bold mb-6">
             Domine programação com clareza e direção.
           </h2>
+
           <p className="text-xl text-gray-300 mb-8">
             Crie roadmaps personalizados com vídeos do YouTube organizados
             estrategicamente para acelerar seu aprendizado.
@@ -57,7 +81,6 @@ export default function Home() {
         </div>
       </section>
 
-
       {/* SOBRE */}
       <section
         id="sobre"
@@ -70,7 +93,6 @@ export default function Home() {
         </p>
       </section>
 
-
       {/* RECURSOS */}
       <section
         id="recursos"
@@ -80,28 +102,27 @@ export default function Home() {
 
         <div className="grid md:grid-cols-3 gap-12 max-w-6xl mx-auto">
           <div>
-            <h4 className="text-2xl font-semibold mb-4">Roadmaps Personalizados</h4>
+            <h4 className="text-2xl font-semibold mb-4">Conteúdo Filtrado</h4>
             <p className="text-gray-300">
-              Organize seus estudos por stack, nível e objetivo.
+              Apenas o que realmente importa para sua evolução.
             </p>
           </div>
 
           <div>
-            <h4 className="text-2xl font-semibold mb-4">Links do YouTube Filtrados</h4>
+            <h4 className="text-2xl font-semibold mb-4">Evolução Guiada</h4>
             <p className="text-gray-300">
-              Apenas conteúdos relevantes e organizados.
+              Você sempre sabe qual é o próximo passo.
             </p>
           </div>
 
           <div>
-            <h4 className="text-2xl font-semibold mb-4">Acompanhamento de Progresso</h4>
+            <h4 className="text-2xl font-semibold mb-4">Clareza Diária</h4>
             <p className="text-gray-300">
-              Visualize sua evolução e mantenha constância.
+              Estude com foco e sem ansiedade.
             </p>
           </div>
         </div>
       </section>
-
 
       {/* PLANOS */}
       <section className="py-32 bg-black text-center px-6">
@@ -109,8 +130,7 @@ export default function Home() {
 
         <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
 
-          {/* MENSAL */}
-          <div className="bg-gradient-to-br from-purple-800 to-blue-800 p-10 rounded-2xl shadow-xl">
+          <div className="bg-gradient-to-br from-purple-800 to-blue-800 p-10 rounded-2xl">
             <h4 className="text-2xl font-semibold mb-4">Plano Mensal</h4>
             <p className="text-4xl font-bold mb-6">R$ 19,99</p>
             <button className="bg-white text-black px-6 py-3 rounded-lg font-semibold">
@@ -118,8 +138,7 @@ export default function Home() {
             </button>
           </div>
 
-          {/* ANUAL */}
-          <div className="bg-gradient-to-br from-blue-800 to-purple-800 p-10 rounded-2xl shadow-xl border border-purple-400">
+          <div className="bg-gradient-to-br from-blue-800 to-purple-800 p-10 rounded-2xl border border-purple-400">
             <h4 className="text-2xl font-semibold mb-4">Plano Anual</h4>
             <p className="text-4xl font-bold mb-2">R$ 199,00</p>
             <p className="text-green-400 mb-6">Economize 2 meses</p>
@@ -131,55 +150,7 @@ export default function Home() {
         </div>
       </section>
 
-
-      {/* FAQ */}
-      <section className="py-32 bg-gradient-to-r from-purple-900 to-blue-900 px-6">
-        <h3 className="text-4xl font-bold text-center mb-12">
-          Ficou alguma dúvida?
-        </h3>
-
-        <div className="max-w-4xl mx-auto space-y-8">
-
-          <div>
-            <h4 className="font-semibold">1. Como funciona o StudyDev?</h4>
-            <p className="text-gray-300">
-              Você cria um roadmap personalizado e recebe conteúdos organizados.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="font-semibold">2. Posso cancelar quando quiser?</h4>
-            <p className="text-gray-300">
-              Sim, o cancelamento pode ser feito a qualquer momento.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="font-semibold">3. Os vídeos são próprios?</h4>
-            <p className="text-gray-300">
-              Utilizamos conteúdos públicos organizados estrategicamente.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="font-semibold">4. Funciona para iniciantes?</h4>
-            <p className="text-gray-300">
-              Sim, há trilhas para iniciantes até avançados.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="font-semibold">5. Posso mudar meu plano depois?</h4>
-            <p className="text-gray-300">
-              Sim, você pode alterar entre mensal e anual.
-            </p>
-          </div>
-
-        </div>
-      </section>
-
-
-      {/* CONTATO + SOCIAL */}
+      {/* FOOTER */}
       <footer
         id="contato"
         className="py-20 bg-black text-center px-6"
@@ -187,26 +158,18 @@ export default function Home() {
         <h3 className="text-3xl font-bold mb-6">Contato</h3>
 
         <p className="text-gray-400 mb-6">
-          contato@studydev.com.br
+          danielly.v@hotmail.com
         </p>
-
-        <div className="flex justify-center gap-8 mb-8">
-          <a
-            href="https://instagram.com/techdanicodeI"
-            target="_blank"
-            className="hover:text-purple-400"
-          >
-            Instagram
-          </a>
-
-          <a
-            href="https://youtube.com/SEU_LINK_AQUI"
-            target="_blank"
-            className="hover:text-purple-400"
-          >
-            YouTube
-          </a>
-        </div>
+       <div className="flex justify-center mb-8">
+  <a
+    href="https://instagram.com/techdanicode"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-gray-300 hover:text-purple-400 transition text-lg"
+  >
+    Instagram · @techdanicode
+  </a>
+</div>
 
         <p className="text-gray-600 text-sm">
           © 2026 StudyDev - Desenvolvido por TDC
