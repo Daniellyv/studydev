@@ -11,7 +11,9 @@ export default function Register() {
 
         {/* PLANO BÁSICO MENSAL */}
         <div className="border border-purple-500 rounded-2xl p-8 text-center">
-          <h2 className="text-2xl font-semibold mb-2">Básico Mensal</h2>
+          <h2 className="text-2xl font-semibold mb-2">
+            Básico Mensal
+          </h2>
 
           <p className="text-gray-400 mb-4">
             Ideal para começar
@@ -59,5 +61,3 @@ export default function Register() {
     </div>
   );
 }
-
-
