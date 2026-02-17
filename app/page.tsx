@@ -1,4 +1,4 @@
-export default function Home() {
+export default function Home() 
   return (
     <div className="bg-black text-white scroll-smooth">
 
@@ -30,43 +30,32 @@ export default function Home() {
         id="home"
         className="relative h-screen flex items-center justify-center text-center"
       >
-        {/* Imagem */}
+        {/* IMAGEM HERO */}
         <img
           src="/hero.png"
-          alt="Imagem principal StudyDev"
+          alt="StudyDev"
           className="absolute inset-0 w-full h-full object-cover"
         />
 
-        {/* Overlay */}
+        {/* OVERLAY */}
         <div className="absolute inset-0 bg-black/70"></div>
 
-        {/* Conteúdo */}
+        {/* CONTEÚDO */}
         <div className="relative z-10 px-6 max-w-4xl">
 
-          {/* ✅ QUALIDADES */}
-          <div className="flex justify-center gap-6 mb-6 text-sm md:text-base text-gray-200 flex-wrap">
-            <span className="flex items-center gap-2">
-              <span className="text-green-400 text-xl">✓</span>
-              Conteúdo filtrado
-            </span>
-
-            <span className="flex items-center gap-2">
-              <span className="text-green-400 text-xl">✓</span>
-              Evolução guiada
-            </span>
-
-            <span className="flex items-center gap-2">
-              <span className="text-green-400 text-xl">✓</span>
-              Clareza diária do próximo passo
-            </span>
+          {/* 3 QUALIDADES */}
+          <div className="flex flex-wrap justify-center gap-6 mb-10 text-sm uppercase tracking-wide text-purple-300">
+            <span>✔ Conteúdo filtrado</span>
+            <span>✔ Evolução guiada</span>
+            <span>✔ Clareza diária do próximo passo</span>
           </div>
 
-          <h2 className="text-5xl md:text-6xl font-bold mb-6">
+          <h2 className="text-5xl font-bold mb-6">
             Domine programação com clareza e direção.
           </h2>
 
           <p className="text-xl text-gray-300 mb-8">
-            Crie roadmaps personalizados com vídeos do YouTube organizados
+            Crie roadmaps personalizados com conteúdos organizados
             estrategicamente para acelerar seu aprendizado.
           </p>
 
@@ -86,10 +75,10 @@ export default function Home() {
         id="sobre"
         className="py-32 bg-gradient-to-r from-purple-900 to-blue-900 text-center px-6"
       >
-        <h3 className="text-4xl font-bold mb-6">Sobre a Plataforma</h3>
+        <h3 className="text-4xl font-bold mb-6">Sobre o StudyDev</h3>
         <p className="max-w-3xl mx-auto text-gray-300 text-lg">
-          O StudyDev foi criado para acabar com a sensação de estudar perdido.
-          Aqui você tem direção, foco e clareza diária sobre o que estudar.
+          O StudyDev existe para acabar com a sensação de estar estudando sem rumo.
+          Aqui você sempre sabe qual é o próximo passo.
         </p>
       </section>
 
@@ -104,49 +93,23 @@ export default function Home() {
           <div>
             <h4 className="text-2xl font-semibold mb-4">Conteúdo Filtrado</h4>
             <p className="text-gray-300">
-              Apenas o que realmente importa para sua evolução.
+              Apenas o que realmente importa para seu objetivo.
             </p>
           </div>
 
           <div>
             <h4 className="text-2xl font-semibold mb-4">Evolução Guiada</h4>
             <p className="text-gray-300">
-              Você sempre sabe qual é o próximo passo.
+              Caminho claro do iniciante ao avançado.
             </p>
           </div>
 
           <div>
             <h4 className="text-2xl font-semibold mb-4">Clareza Diária</h4>
             <p className="text-gray-300">
-              Estude com foco e sem ansiedade.
+              Você sempre sabe o que estudar hoje.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* PLANOS */}
-      <section className="py-32 bg-black text-center px-6">
-        <h3 className="text-4xl font-bold mb-12">Escolha seu Plano</h3>
-
-        <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
-
-          <div className="bg-gradient-to-br from-purple-800 to-blue-800 p-10 rounded-2xl">
-            <h4 className="text-2xl font-semibold mb-4">Plano Mensal</h4>
-            <p className="text-4xl font-bold mb-6">R$ 19,99</p>
-            <button className="bg-white text-black px-6 py-3 rounded-lg font-semibold">
-              Assinar Mensal
-            </button>
-          </div>
-
-          <div className="bg-gradient-to-br from-blue-800 to-purple-800 p-10 rounded-2xl border border-purple-400">
-            <h4 className="text-2xl font-semibold mb-4">Plano Anual</h4>
-            <p className="text-4xl font-bold mb-2">R$ 199,00</p>
-            <p className="text-green-400 mb-6">Economize 2 meses</p>
-            <button className="bg-white text-black px-6 py-3 rounded-lg font-semibold">
-              Assinar Anual
-            </button>
-          </div>
-
         </div>
       </section>
 
@@ -158,21 +121,22 @@ export default function Home() {
         <h3 className="text-3xl font-bold mb-6">Contato</h3>
 
         <p className="text-gray-400 mb-6">
-          danielly.v@hotmail.com
+          studydev.app@gmail.com
         </p>
-       <div className="flex justify-center mb-8">
-  <a
-    href="https://instagram.com/techdanicode"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="text-gray-300 hover:text-purple-400 transition text-lg"
-  >
-    Instagram · @techdanicode
-  </a>
-</div>
+
+        <div className="flex justify-center gap-8 mb-8">
+          <a
+            href="https://instagram.com/techdanicode"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-purple-400"
+          >
+            Instagram @techdanicode
+          </a>
+        </div>
 
         <p className="text-gray-600 text-sm">
-          © 2026 StudyDev - Desenvolvido por TDC
+          © 2026 StudyDev — Desenvolvido por TechDaniCode
         </p>
       </footer>
 
